@@ -47,7 +47,7 @@
 
   /* HERO (dark, animated) */
   .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:96px 0 88px}
-  .blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;z-index:0}
+  .blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;z-index:0;pointer-events:none}
   .blob.p{width:480px;height:480px;background:var(--purple);top:-140px;left:-100px;animation:float1 16s ease-in-out infinite}
   .blob.c{width:420px;height:420px;background:var(--cyan);bottom:-160px;right:-80px;animation:float2 19s ease-in-out infinite}
   .blob.d{width:300px;height:300px;background:var(--purple-deep);top:40%;left:40%;opacity:.35;animation:float1 22s ease-in-out infinite reverse}
@@ -123,7 +123,7 @@
   .req p{color:var(--g60);font-size:.95rem}
   /* highlighted AI fundamentals */
   .req-ai{grid-column:1/-1;background:linear-gradient(120deg,var(--ink),#2f2547);color:#fff;border:none;position:relative;overflow:hidden;padding:34px}
-  .req-ai::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,var(--purple),transparent 70%);right:-60px;top:-80px;opacity:.5}
+  .req-ai::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,var(--purple),transparent 70%);right:-60px;top:-80px;opacity:.5;pointer-events:none}
   .req-ai .k{color:var(--cyan);position:relative}
   .req-ai h3{font-size:1.6rem;margin:10px 0 8px;position:relative}
   .req-ai p{color:#C7CDD6;font-size:1.05rem;position:relative}
@@ -143,7 +143,7 @@
 
   /* apply */
   .apply-block{background:linear-gradient(125deg,var(--purple-deep),var(--purple) 55%,#b56bff);border-radius:24px;padding:52px 46px;color:#fff;position:relative;overflow:hidden}
-  .apply-block::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,var(--cyan),transparent 70%);right:-100px;bottom:-140px;opacity:.4}
+  .apply-block::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,var(--cyan),transparent 70%);right:-100px;bottom:-140px;opacity:.4;pointer-events:none}
   .apply-block .eyebrow{color:#E6D6FF;position:relative}
   .apply-block h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin:10px 0 8px;position:relative}
   .apply-block .sub{color:#EBDDFF;margin-bottom:28px;max-width:48ch;position:relative}
